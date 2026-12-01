@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAVI Charbel M. B. | English (A1–C2) & TOEIC Practice Hub</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #2563eb;
+      --accent: #0ea5e9;
+      --gold: #d97706;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --danger: #dc2626;
+      --danger-bg: #fee2e2;
+      --radius: 14px;
+      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -6px rgba(15, 23, 42, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      background: var(--primary);
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary-light);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+      color: #fff;
+      padding: 4rem 1.25rem 3.5rem;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+      color: #e0f2fe;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      max-width: 680px;
+      margin: 0 auto 2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.2rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.45rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: #f59e0b;
+      color: #0f172a;
+      box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-primary:hover {
+      background: #fbbf24;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .trust-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.75rem;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 1.5rem;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-title h2 {
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title p {
+      color: var(--muted);
+    }
+
+    /* Test Selector Grid */
+    .category-label {
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin: 1.5rem 0 0.75rem;
+    }
+
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .test-card-btn {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 0.85rem;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .test-card-btn:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .test-card-btn.active {
+      border-color: var(--primary-light);
+      background: #eff6ff;
+    }
+
+    .level-tag {
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+
+    .level-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .toeic-card-btn {
+      border-left: 5px solid var(--gold);
+    }
+
+    /* Quiz Workspace */
+    .quiz-box {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 1.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .quiz-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .quiz-title-wrap h3 {
+      font-size: 1.3rem;
+      color: var(--primary);
+    }
+
+    .quiz-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .timer-badge {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.95rem;
+    }
+
+    .timer-badge.warning {
+      background: var(--danger-bg);
+      color: var(--danger);
+      border-color: #fecaca;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary-light), var(--accent));
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Audio Player for TOEIC */
+    .audio-panel {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 12px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .audio-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-audio {
+      background: var(--primary-light);
+      color: #fff;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-audio:hover {
+      background: var(--primary);
+    }
+
+    .btn-script {
+      background: #fff;
+      color: var(--primary);
+      border: 1px solid #93c5fd;
+      padding: 0.5rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .audio-status {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .script-box {
+      background: #fff;
+      border-left: 4px solid var(--accent);
+      padding: 0.75rem;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      color: var(--text);
+      display: none;
+    }
+
+    .question-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 1.15rem;
+      color: var(--text);
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 0.95rem 1.1rem;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: #fff;
+      font-size: 0.98rem;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary-light);
+      background: #f8fafc;
+    }
+
+    .option-btn.selected {
+      border-color: var(--primary-light);
+      background: #eff6ff;
+      font-weight: 700;
+    }
+
+    .option-btn.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #14532d;
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #7f1d1d;
+    }
+
+    .explanation-box {
+      margin-top: 1.15rem;
+      padding: 0.95rem 1.1rem;
+      border-radius: 10px;
+      background: #f8fafc;
+      border-left: 4px solid var(--primary-light);
+      font-size: 0.94rem;
+      display: none;
+    }
+
+    .quiz-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--text);
+      padding: 0.7rem 1.2rem;
+      border-radius: 9px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .btn-next {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.7rem 1.4rem;
+      border-radius: 9px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-next:hover {
+      background: var(--primary-light);
+    }
+
+    /* Results Screen */
+    .results-panel {
+      text-align: center;
+      padding: 1rem 0;
+    }
+
+    .score-circle {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: #eff6ff;
+      border: 6px solid var(--primary-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.2rem;
+    }
+
+    .score-num {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .score-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .review-list {
+      text-align: left;
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .review-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      background: #f8fafc;
+    }
+
+    .review-item.ok {
+      border-left: 4px solid var(--success);
+    }
+
+    .review-item.bad {
+      border-left: 4px solid var(--danger);
+    }
+
+    /* About Founder Section */
+    .about-section {
+      margin-top: 4rem;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .founder-card {
+      background: linear-gradient(145deg, #1e3a8a, #0f172a);
+      color: #fff;
+      padding: 2rem 1.5rem;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .founder-avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: #f59e0b;
+      color: #0f172a;
+      font-size: 1.9rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+      border: 4px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .founder-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .founder-loc {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-bottom: 1rem;
+    }
+
+    .cred-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .cred-badge {
+      background: rgba(255, 255, 255, 0.14);
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .linkedin-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #0a66c2;
+      color: #fff;
+      text-decoration: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      transition: background 0.2s;
+    }
+
+    .linkedin-btn:hover {
+      background: #004182;
+    }
+
+    .about-content h2 {
+      color: var(--primary);
+      font-size: 1.65rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      margin-bottom: 0.9rem;
+    }
+
+    .exam-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .exam-pill {
+      background: #f1f5f9;
+      padding: 0.65rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary);
+      border-left: 3px solid var(--primary-light);
+    }
+
+    footer {
+      margin-top: 4rem;
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 2rem 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      .about-section {
+        grid-template-columns: 1fr;
+        padding: 1.5rem;
+      }
+      .quiz-box {
+        padding: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand">
+        <span class="brand-badge">SC</span>
+        <span>SAVI English &amp; TOEIC Hub</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#tests">CEFR Tests (A1–C2)</a></li>
+          <li><a href="#toeic-section">TOEIC Prep</a></li>
+          <li><a href="#about">About Founder</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <span class="hero-pill">100% Free Online Practice &bull; Created in Cotonou, Benin</span>
+      <h1>Master General English (A1–C2) &amp; Ace the TOEIC Exam</h1>
+      <p>
+        Interactive practice tests with countdown timers, instant answer feedback, grammar explanations, and simulated TOEIC listening audio—open to students everywhere with one click.
+      </p>
+      <div class="hero-buttons">
+        <a href="#tests" class="btn btn-primary">Start A1–C2 Practice</a>
+        <a href="#toeic-section" class="btn btn-outline">Practice TOEIC Now</a>
+      </div>
+      <div class="trust-bar">
+        <span>&#10004; CEFR Levels A1 to C2</span>
+        <span>&#10004; TOEIC Listening &amp; Reading</span>
+        <span>&#10004; Instant Score &amp; Explanations</span>
+        <span>&#10004; No Registration Required</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main>
+    <section id="tests">
+      <div class="section-title">
+        <h2>Choose Your Practice Test</h2>
+        <p>Select a General English level (A1–C2) or a TOEIC exam module below to begin immediately.</p>
+      </div>
+
+      <!-- CEFR Levels -->
+      <div class="category-label">General English (CEFR A1 – C2)</div>
+      <div class="test-grid">
+        <button class="test-card-btn active" onclick="loadQuiz('A1', this)">
+          <span class="level-tag">A1</span>
+          <span class="level-desc">Beginner</span>
+        </button>
+        <button class="test-card-btn" onclick="loadQuiz('A2', this)">
+          <span class="level-tag">A2</span>
+          <span class="level-desc">Elementary</span>
+        </button>
+        <button class="test-card-btn" onclick="loadQuiz('B1', this)">
+          <span class="level-tag">B1</span>
+          <span class="level-desc">Intermediate</span>
+        </button>
+        <button class="test-card-btn" onclick="loadQuiz('B2', this)">
+          <span class="level-tag">B2</span>
+          <span class="level-desc">Upper-Intermediate</span>
+        </button>
+        <button class="test-card-btn" onclick="loadQuiz('C1', this)">
+          <span class="level-tag">C1</span>
+          <span class="level-desc">Advanced</span>
+        </button>
+        <button class="test-card-btn" onclick="loadQuiz('C2', this)">
+          <span class="level-tag">C2</span>
+          <span class="level-desc">Proficiency</span>
+        </button>
+      </div>
+
+      <!-- TOEIC Modules -->
+      <div class="category-label" id="toeic-section">TOEIC Exam Preparation</div>
+      <div class="test-grid">
+        <button class="test-card-btn toeic-card-btn" onclick="loadQuiz('TOEIC_LISTENING', this)">
+          <span class="level-tag">TOEIC Listening</span>
+          <span class="level-desc">Parts 2 &amp; 3 (Audio Simulation)</span>
+        </button>
+        <button class="test-card-btn toeic-card-btn" onclick="loadQuiz('TOEIC_READING', this)">
+          <span class="level-tag">TOEIC Reading</span>
+          <span class="level-desc">Part 5 Business Grammar &amp; Vocab</span>
+        </button>
+      </div>
+
+      <!-- Interactive Quiz Box -->
+      <div class="quiz-box" id="quiz-container">
+        <div class="quiz-header">
+          <div class="quiz-title-wrap">
+            <h3 id="quiz-title">A1 — Beginner English Test</h3>
+            <div class="quiz-meta" id="quiz-meta">Question 1 of 5</div>
+          </div>
+          <div class="timer-badge" id="timer-display">05:00</div>
+        </div>
+
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+
+        <div id="quiz-body">
+          <!-- Audio Panel (Only visible for TOEIC Listening) -->
+          <div class="audio-panel" id="audio-panel" style="display:none;">
+            <div class="audio-controls">
+              <button class="btn-audio" onclick="playAudioPrompt()">&#128266; Play Listening Audio</button>
+              <button class="btn-script" onclick="toggleScript()">Show / Hide Transcript</button>
+              <span class="audio-status" id="audio-status">Click Play to listen to the prompt</span>
+            </div>
+            <div class="script-box" id="script-box"></div>
+          </div>
+
+          <div class="question-text" id="question-text">Loading question...</div>
+          <div class="options-list" id="options-list"></div>
+          <div class="explanation-box" id="explanation-box"></div>
+
+          <div class="quiz-footer">
+            <button class="btn-secondary" onclick="restartCurrentQuiz()">Restart Test</button>
+            <button class="btn-next" id="next-btn" onclick="nextQuestion()">Next Question &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Results View -->
+        <div class="results-panel" id="results-panel" style="display:none;">
+          <div class="score-circle">
+            <span class="score-num" id="final-score">0/5</span>
+            <span class="score-label" id="final-percent">0%</span>
+          </div>
+          <h3 id="result-heading">Great Job!</h3>
+          <p id="result-feedback" style="color: var(--muted); max-width: 550px; margin: 0.4rem auto 1.2rem;"></p>
+          <button class="btn btn-primary" onclick="restartCurrentQuiz()">Retake This Test</button>
+          <div class="review-list" id="review-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About SAVI Charbel M. B. -->
+    <section class="about-section" id="about">
+      <div class="founder-card">
+        <div class="founder-avatar">SC</div>
+        <h3>SAVI Charbel M. B.</h3>
+        <div class="founder-loc">Cotonou, Benin &#127463;&#127471;</div>
+        <div class="cred-badges">
+          <span class="cred-badge">IELTS</span>
+          <span class="cred-badge">TOEFL</span>
+          <span class="cred-badge">TOEIC</span>
+          <span class="cred-badge">Cambridge English</span>
+        </div>
+        <!-- REPLACE href BELOW WITH YOUR REAL LINKEDIN PROFILE URL -->
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+          Connect on LinkedIn &rarr;
+        </a>
+      </div>
+
+      <div class="about-content">
+        <h2>About the Founder &amp; Mission</h2>
+        <p>
+          Welcome! I am <strong>SAVI Charbel M. B.</strong>, based in <strong>Cotonou, Benin</strong>. At university, I study <strong>British and American Studies</strong>, focusing on Anglophone language, culture, and communication.
+        </p>
+        <p>
+          Alongside my university studies, I have completed specialized training in major international English proficiency frameworks—including <strong>IELTS, TOEFL, TOEIC, and Cambridge English</strong>. My goal is to provide learners in Benin and across the world with a reliable, completely free platform to assess their CEFR level (A1 to C2) and build exam confidence.
+        </p>
+        <div class="exam-list">
+          <div class="exam-pill">CEFR General English (A1–C2)</div>
+          <div class="exam-pill">TOEIC Listening &amp; Reading</div>
+          <div class="exam-pill">IELTS &amp; TOEFL Foundations</div>
+          <div class="exam-pill">Cambridge Exam Prep</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> <strong>SAVI Charbel M. B.</strong> &mdash; Cotonou, Benin. Free English &amp; TOEIC Practice Platform.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const quizzes = {
+      A1: {
+        title: "A1 — Beginner English Test",
+        timeSeconds: 300,
+        questions: [
+          {
+            q: "Hello! My name ___ Charbel.",
+            options: ["am", "is", "are", "be"],
+            answer: 1,
+            exp: "With singular third-person subjects like 'My name' (it), we use 'is'."
+          },
+          {
+            q: "She ___ from Cotonou, Benin.",
+            options: ["come", "comes", "coming", "to come"],
+            answer: 1,
+            exp: "In the present simple tense, we add '-s' to the verb for he/she/it: 'She comes'."
+          },
+          {
+            q: "___ you speak English?",
+            options: ["Do", "Does", "Are", "Is"],
+            answer: 0,
+            exp: "We use the auxiliary verb 'Do' to form present simple questions with 'you'."
+          },
+          {
+            q: "There ___ three books on the desk.",
+            options: ["is", "are", "am", "be"],
+            answer: 1,
+            exp: "'Three books' is plural, so we use 'There are'."
+          },
+          {
+            q: "I usually wake up ___ 7 o'clock.",
+            options: ["in", "on", "at", "to"],
+            answer: 2,
+            exp: "We use the preposition 'at' with exact clock times (at 7 o'clock)."
+          }
+        ]
+      },
+      A2: {
+        title: "A2 — Elementary English Test",
+        timeSeconds: 300,
+        questions: [
+          {
+            q: "Yesterday, we ___ to the university library.",
+            options: ["go", "goes", "went", "going"],
+            answer: 2,
+            exp: "'Yesterday' indicates the past simple tense. The past simple of 'go' is 'went'."
+          },
+          {
+            q: "This exercise is ___ than the last one.",
+            options: ["easy", "easier", "easiest", "more easy"],
+            answer: 1,
+            exp: "Short adjectives ending in '-y' form the comparative with '-ier' (easier than)."
+          },
+          {
+            q: "Look! It ___ outside right now.",
+            options: ["rains", "rained", "is raining", "rain"],
+            answer: 2,
+            exp: "'Right now' describes an action happening at this moment, so we use the present continuous ('is raining')."
+          },
+          {
+            q: "How ___ water do you drink every day?",
+            options: ["many", "much", "few", "a lot"],
+            answer: 1,
+            exp: "'Water' is an uncountable noun, so we ask 'How much water'."
+          },
+          {
+            q: "I have studied English ___ 2020.",
+            options: ["for", "since", "from", "during"],
+            answer: 1,
+            exp: "We use 'since' with a specific starting point in time (since 2020), and 'for' with a duration."
+          }
+        ]
+      },
+      B1: {
+        title: "B1 — Intermediate English Test",
+        timeSeconds: 360,
+        questions: [
+          {
+            q: "If it rains tomorrow, we ___ the class indoors.",
+            options: ["hold", "held", "will hold", "would hold"],
+            answer: 2,
+            exp: "First conditional for real future possibilities: If + present simple, will + base verb."
+          },
+          {
+            q: "She suggested ___ earlier to avoid traffic.",
+            options: ["to leave", "leave", "leaving", "left"],
+            answer: 2,
+            exp: "The verb 'suggest' is followed by a gerund (-ing form), not an infinitive."
+          },
+          {
+            q: "The report ___ by the manager yesterday afternoon.",
+            options: ["signed", "was signed", "has signed", "is signing"],
+            answer: 1,
+            exp: "The subject ('The report') received the action in the past, requiring the past passive ('was signed')."
+          },
+          {
+            q: "I'm really looking forward to ___ you next week.",
+            options: ["meet", "meeting", "met", "be met"],
+            answer: 1,
+            exp: "In 'look forward to', 'to' is a preposition, so it must be followed by a gerund ('meeting')."
+          },
+          {
+            q: "You ___ wear a uniform at this university; it's optional.",
+            options: ["mustn't", "don't have to", "shouldn't", "can't"],
+            answer: 1,
+            exp: "'Don't have to' means something is not necessary (optional). 'Mustn't' means forbidden."
+          }
+        ]
+      },
+      B2: {
+        title: "B2 — Upper-Intermediate English Test",
+        timeSeconds: 360,
+        questions: [
+          {
+            q: "By the time we arrived at the station, the train ___.",
+            options: ["already left", "has already left", "had already left", "was leaving"],
+            answer: 2,
+            exp: "We use the past perfect ('had already left') for an action completed before another past action."
+          },
+          {
+            q: "If I ___ more time yesterday, I would have helped you.",
+            options: ["had", "have", "had had", "would have"],
+            answer: 2,
+            exp: "Third conditional (unreal past): If + past perfect ('had had'), would have + past participle."
+          },
+          {
+            q: "Not only ___ fluent English, but she also speaks French.",
+            options: ["she speaks", "does she speak", "speaks she", "she does speak"],
+            answer: 1,
+            exp: "Negative adverbials like 'Not only' at the start of a sentence require subject-auxiliary inversion ('does she speak')."
+          },
+          {
+            q: "The new budget aims to ___ unnecessary expenses.",
+            options: ["put up with", "cut down on", "look down on", "run out of"],
+            answer: 1,
+            exp: "'Cut down on' is a phrasal verb meaning to reduce the amount of something."
+          },
+          {
+            q: "He apologized ___ late to the interview.",
+            options: ["to arrive", "for arriving", "on arriving", "that he arrives"],
+            answer: 1,
+            exp: "The correct collocation is 'apologize for + noun/-ing'."
+          }
+        ]
+      },
+      C1: {
+        title: "C1 — Advanced English Test",
+        timeSeconds: 420,
+        questions: [
+          {
+            q: "Scarcely ___ the room when the phone began to ring.",
+            options: ["he entered", "he had entered", "had he entered", "did he enter"],
+            answer: 2,
+            exp: "After 'Scarcely' at the beginning of a sentence, we invert the auxiliary and subject: 'Scarcely had he entered... when...'."
+          },
+          {
+            q: "The committee's credibility was ___ by the lack of reliable data.",
+            options: ["undermined", "underlined", "undertaken", "undergone"],
+            answer: 0,
+            exp: "'Undermine' means to weaken or damage something gradually (especially credibility or authority)."
+          },
+          {
+            q: "___ the heavy rain, the outdoor ceremony went ahead as planned.",
+            options: ["Despite of", "Notwithstanding", "Even though", "Whereas"],
+            answer: 1,
+            exp: "'Notwithstanding' (like 'Despite', without 'of') is a formal preposition meaning 'in spite of' followed by a noun phrase."
+          },
+          {
+            q: "It is imperative that every candidate ___ on time.",
+            options: ["arrives", "arrived", "arrive", "will arrive"],
+            answer: 2,
+            exp: "Expressions of urgency ('It is imperative that...') trigger the mandative subjunctive (base form: 'arrive')."
+          },
+          {
+            q: "Her argument was so ___ that even her fiercest critics were persuaded.",
+            options: ["complacent", "compelling", "trivial", "ambiguous"],
+            answer: 1,
+            exp: "'Compelling' means convincing and persuasive."
+          }
+        ]
+      },
+      C2: {
+        title: "C2 — Proficiency English Test",
+        timeSeconds: 420,
+        questions: [
+          {
+            q: "The diplomat's remarks were deliberately ___, leaving both sides unsure of his true stance.",
+            options: ["equivocal", "ephemeral", "meticulous", "unanimous"],
+            answer: 0,
+            exp: "'Equivocal' means intentionally vague or open to more than one interpretation."
+          },
+          {
+            q: "Were the company ___ bankrupt, thousands of jobs would be jeopardized.",
+            options: ["going", "to go", "go", "went"],
+            answer: 1,
+            exp: "Formal inverted second conditional uses 'Were + subject + to-infinitive' ('Were the company to go...')."
+          },
+          {
+            q: "The author's prose is celebrated for its ___, conveying profound ideas in remarkably few words.",
+            options: ["verbosity", "brevity", "redundancy", "ambiguity"],
+            answer: 1,
+            exp: "'Brevity' refers to concise and exact use of words in writing or speech."
+          },
+          {
+            q: "Little ___ that the discovery would revolutionize modern linguistics.",
+            options: ["she realized", "had she realize", "did she realize", "was she realizing"],
+            answer: 2,
+            exp: "'Little' placed at the start with a negative meaning requires inversion: 'Little did she realize...'."
+          },
+          {
+            q: "The new evidence is entirely ___ with our initial hypothesis.",
+            options: ["congruent", "reluctant", "detrimental", "indifferent"],
+            answer: 0,
+            exp: "'Congruent with' means in agreement or harmony with something."
+          }
+        ]
+      },
+      TOEIC_LISTENING: {
+        title: "TOEIC Listening Practice (Parts 2 & 3)",
+        timeSeconds: 480,
+        hasAudio: true,
+        questions: [
+          {
+            audio: "Where is the quarterly budget meeting being held?",
+            q: "Listen to the question and choose the best response:",
+            options: [
+              "(A) At 2:00 PM this afternoon.",
+              "(B) In Conference Room B on the third floor.",
+              "(C) Yes, the budget was approved."
+            ],
+            answer: 1,
+            exp: "The prompt asks 'Where...?', so the correct response must give a location: 'In Conference Room B'."
+          },
+          {
+            audio: "Would you like me to print out the itinerary for your trip?",
+            q: "Listen to the question and choose the best response:",
+            options: [
+              "(A) That would be great, thank you.",
+              "(B) I went there last month.",
+              "(C) On the top shelf."
+            ],
+            answer: 0,
+            exp: "'Would you like me to...' is an offer of help. 'That would be great, thank you' politely accepts the offer."
+          },
+          {
+            audio: "Who is in charge of training the new interns?",
+            q: "Listen to the question and choose the best response:",
+            options: [
+              "(A) For about six weeks.",
+              "(B) Ms. Laurent from Human Resources.",
+              "(C) They trained at the main branch."
+            ],
+            answer: 1,
+            exp: "The question begins with 'Who...?', so the answer must identify a person ('Ms. Laurent')."
+          },
+          {
+            audio: "Why hasn't the shipment arrived yet?",
+            q: "Listen to the question and choose the best response:",
+            options: [
+              "(A) It was delayed at customs this morning.",
+              "(B) By cargo ship, usually.",
+              "(C) Yes, I shipped it yesterday."
+            ],
+            answer: 0,
+            exp: "Questions starting with 'Why' require a reason ('It was delayed at customs')."
+          },
+          {
+            audio: "Attention passengers on Flight 402 to London. Due to a brief maintenance check, boarding has been moved from Gate 12 to Gate 18. Boarding will begin in twenty minutes. Thank you for your patience.",
+            q: "Listen to the announcement: Why was the boarding gate changed?",
+            options: [
+              "(A) Because of severe weather",
+              "(B) For a maintenance inspection",
+              "(C) The flight was overbooked",
+              "(D) A passenger arrived late"
+            ],
+            answer: 1,
+            exp: "The speaker states: 'Due to a brief maintenance check, boarding has been moved from Gate 12 to Gate 18.'"
+          }
+        ]
+      },
+      TOEIC_READING: {
+        title: "TOEIC Reading Practice (Part 5)",
+        timeSeconds: 480,
+        questions: [
+          {
+            q: "All expense reports must be submitted to the accounting department ___ Friday afternoon.",
+            options: ["until", "by", "during", "since"],
+            answer: 1,
+            exp: "We use 'by' to indicate a deadline (no later than Friday afternoon)."
+          },
+          {
+            q: "Ms. Tanaka was promoted because of her ___ dedication to customer satisfaction.",
+            options: ["exception", "exceptionally", "exceptional", "exceptions"],
+            answer: 2,
+            exp: "We need an adjective ('exceptional') to modify the noun 'dedication'."
+          },
+          {
+            q: "___ the high cost of raw materials, the factory maintained its profit margin.",
+            options: ["Although", "Despite", "Because", "Unless"],
+            answer: 1,
+            exp: "'Despite' is a preposition showing contrast and is followed by a noun phrase ('the high cost...'). 'Although' requires a subject + verb."
+          },
+          {
+            q: "Please review the attached contract carefully before ___ your signature.",
+            options: ["add", "added", "adding", "addition"],
+            answer: 2,
+            exp: "After the preposition 'before' (without a subject), use the gerund form ('adding')."
+          },
+          {
+            q: "The software update will install ___ once you restart your computer.",
+            options: ["automatic", "automate", "automatically", "automation"],
+            answer: 2,
+            exp: "An adverb ('automatically') is needed to modify the verb 'will install'."
+          }
+        ]
+      }
+    };
+
+    let currentKey = "A1";
+    let currentIndex = 0;
+    let userAnswers = [];
+    let timerInterval = null;
+    let timeLeft = 300;
+    let answeredCurrent = false;
+
+    function loadQuiz(key, btnEl) {
+      if (btnEl) {
+        document.querySelectorAll(".test-card-btn").forEach(b => b.classList.remove("active"));
+        btnEl.classList.add("active");
+      }
+      stopSpeech();
+      currentKey = key;
+      currentIndex = 0;
+      const quiz = quizzes[key];
+      userAnswers = new Array(quiz.questions.length).fill(null);
+      timeLeft = quiz.timeSeconds;
+
+      document.getElementById("quiz-title").textContent = quiz.title;
+      document.getElementById("results-panel").style.display = "none";
+      document.getElementById("quiz-body").style.display = "block";
+
+      startTimer();
+      renderQuestion();
+      document.getElementById("quiz-container").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        timeLeft--;
+        updateTimerDisplay();
+        if (timeLeft <= 0) {
+          clearInterval(timerInterval);
+          showResults();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const mins = Math.floor(timeLeft / 60);
+      const secs = timeLeft % 60;
+      const display = document.getElementById("timer-display");
+      display.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      if (timeLeft <= 30) {
+        display.classList.add("warning");
+      } else {
+        display.classList.remove("warning");
+      }
+    }
+
+    function renderQuestion() {
+      stopSpeech();
+      answeredCurrent = userAnswers[currentIndex] !== null;
+      const quiz = quizzes[currentKey];
+      const total = quiz.questions.length;
+      const qObj = quiz.questions[currentIndex];
+
+      document.getElementById("quiz-meta").textContent = `Question ${currentIndex + 1} of ${total}`;
+      document.getElementById("progress-fill").style.width = `${((currentIndex + 1) / total) * 100}%`;
+
+      // Handle Audio Panel for TOEIC Listening
+      const audioPanel = document.getElementById("audio-panel");
+      const scriptBox = document.getElementById("script-box");
+      if (quiz.hasAudio && qObj.audio) {
+        audioPanel.style.display = "flex";
+        scriptBox.style.display = "none";
+        scriptBox.textContent = qObj.audio;
+        document.getElementById("audio-status").textContent = "Click Play to listen to the prompt";
+      } else {
+        audioPanel.style.display = "none";
+      }
+
+      document.getElementById("question-text").textContent = qObj.q;
+
+      const optionsList = document.getElementById("options-list");
+      optionsList.innerHTML = "";
+
+      qObj.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "option-btn";
+        btn.textContent = optText;
+
+        if (answeredCurrent) {
+          btn.disabled = true;
+          if (idx === qObj.answer) btn.classList.add("correct");
+          else if (idx === userAnswers[currentIndex]) btn.classList.add("wrong");
+        } else {
+          btn.onclick = () => selectOption(idx);
+        }
+        optionsList.appendChild(btn);
+      });
+
+      const expBox = document.getElementById("explanation-box");
+      if (answeredCurrent) {
+        expBox.style.display = "block";
+        expBox.innerHTML = `<strong>Explanation:</strong> ${qObj.exp}`;
+      } else {
+        expBox.style.display = "none";
+      }
+
+      const nextBtn = document.getElementById("next-btn");
+      nextBtn.textContent = currentIndex === total - 1 ? "Finish & See Score" : "Next Question →";
+    }
+
+    function selectOption(selectedIdx) {
+      if (answeredCurrent) return;
+      answeredCurrent = true;
+      userAnswers[currentIndex] = selectedIdx;
+
+      const qObj = quizzes[currentKey].questions[currentIndex];
+      const buttons = document.querySelectorAll("#options-list .option-btn");
+
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        if (idx === qObj.answer) {
+          btn.classList.add("correct");
+        } else if (idx === selectedIdx) {
+          btn.classList.add("wrong");
+        }
+      });
+
+      const expBox = document.getElementById("explanation-box");
+      expBox.style.display = "block";
+      expBox.innerHTML = `<strong>Explanation:</strong> ${qObj.exp}`;
+    }
+
+    function nextQuestion() {
+      const total = quizzes[currentKey].questions.length;
+      if (currentIndex < total - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+
+    function restartCurrentQuiz() {
+      loadQuiz(currentKey, null);
+    }
+
+    function showResults() {
+      stopSpeech();
+      clearInterval(timerInterval);
+      const quiz = quizzes[currentKey];
+      const total = quiz.questions.length;
+      let score = 0;
+
+      const reviewList = document.getElementById("review-list");
+      reviewList.innerHTML = "";
+
+      quiz.questions.forEach((qObj, i) => {
+        const chosen = userAnswers[i];
+        const isCorrect = chosen === qObj.answer;
+        if (isCorrect) score++;
+
+        const div = document.createElement("div");
+        div.className = `review-item ${isCorrect ? "ok" : "bad"}`;
+        div.innerHTML = `
+          <div style="font-weight:700; margin-bottom:0.35rem;">Q${i + 1}: ${qObj.q}</div>
+          <div style="font-size:0.9rem;">
+            Your answer: <strong>${chosen !== null ? qObj.options[chosen] : "Not answered"}</strong>
+            ${isCorrect ? "&#9989;" : `&#10060; &bull; Correct: <strong>${qObj.options[qObj.answer]}</strong>`}
+          </div>
+          <div style="font-size:0.86rem; color: var(--muted); margin-top:0.3rem;">${qObj.exp}</div>
+        `;
+        reviewList.appendChild(div);
+      });
+
+      const percent = Math.round((score / total) * 100);
+      document.getElementById("final-score").textContent = `${score}/${total}`;
+      document.getElementById("final-percent").textContent = `${percent}%`;
+
+      const heading = document.getElementById("result-heading");
+      const feedback = document.getElementById("result-feedback");
+
+      if (percent >= 80) {
+        heading.textContent = "Excellent Performance!";
+        feedback.textContent = "You have a strong command of this section. Try the next CEFR level or TOEIC module to challenge yourself further.";
+      } else if (percent >= 60) {
+        heading.textContent = "Good Progress!";
+        feedback.textContent = "You're on the right track. Review the explanations below and retake the test to aim for 100%.";
+      } else {
+        heading.textContent = "Keep Practicing!";
+        feedback.textContent = "Review each grammar explanation carefully below, then try again. Consistent practice builds mastery.";
+      }
+
+      document.getElementById("quiz-body").style.display = "none";
+      document.getElementById("results-panel").style.display = "block";
+    }
+
+    // Speech Synthesis for TOEIC Listening
+    function playAudioPrompt() {
+      const qObj = quizzes[currentKey].questions[currentIndex];
+      const status = document.getElementById("audio-status");
+
+      if (!("speechSynthesis" in window)) {
+        status.textContent = "Audio not supported on this browser — click 'Show Transcript' to read.";
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(qObj.audio);
+      utter.lang = "en-US";
+      utter.rate = 0.95;
+
+      utter.onstart = () => {
+        status.textContent = "Playing audio...";
+      };
+      utter.onend = () => {
+        status.textContent = "Audio finished. Click Play to replay.";
+      };
+      utter.onerror = () => {
+        status.textContent = "Could not play audio — use 'Show Transcript' below.";
+      };
+
+      window.speechSynthesis.speak(utter);
+    }
+
+    function stopSpeech() {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    }
+
+    function toggleScript() {
+      const box = document.getElementById("script-box");
+      box.style.display = box.style.display === "block" ? "none" : "block";
+    }
+
+    // Initialize first quiz on load
+    loadQuiz("A1", document.querySelector(".test-card-btn"));
+  </script>
+</body>
+</html>
